@@ -1,28 +1,22 @@
 # 📊 Financial Performance & Profitability Dashboard
 
-An interactive Power BI report analysing sales, profit and discounting across countries, products and segments, plus a retail (Superstore) sales analysis.
+An interactive Power BI solution for analysing revenue, cost, profitability and discount impact.
 
-## 📌 Headline KPIs (Sep 2013 – Dec 2014)
+## Business Problem
+Strong sales can conceal weak margins. This project identifies which segments, products and discount levels affect profitability.
 
-| Sales | Profit | Margin | Units Sold |
-|---|---|---|---|
-| $118.73M | $16.89M | 14.2% | 1.13M |
+## Solution
+Developed an interactive dashboard by transforming data in Power Query, building date-based data models, creating DAX measures and designing filterable KPI views.
 
-## 💡 Key Insights
+## Key Findings
+- The Enterprise segment operates at a loss (-3.1% margin).
+- Profit margin declines from 21.9% without discounts to 9.1% in the high-discount band.
+- The Government segment contributes approximately two thirds of total profit.
 
-- Enterprise is the only loss-making segment (-3.1% margin).
-- Government delivers about two thirds of total profit.
-- Discounting cuts margin from 21.9% (none) to 9.1% (high).
-- Sep–Dec sales grew 36.9% year on year.
-- Retail: order lines discounted above 20% run at a -37.3% margin.
+## Recommendations
+Review Enterprise pricing and strengthen discount approval controls to protect margins.
 
-## 🛠️ Tools
+Tools: Power BI · Power Query · DAX
 
-Power BI · Power Query · DAX (time intelligence, SVG sparklines) · Bookmarks · Slicers
-
-## 🚀 How to Use
-
-Download the `.pbix` file and open it in Power BI Desktop. To refresh, update the Excel paths in **Data source settings**.
-
-## 👤 Author
+# Author:
 Tanish Makde
